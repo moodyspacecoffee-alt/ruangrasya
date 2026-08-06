@@ -6,17 +6,18 @@
 <title>Ruang Rasya ✷</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bubblegum:#F6C9DF; --bubblegum-deep:#EFA9C9; --cream:#FCF8EE; --lime:#CDE85A;
-  --coral:#F0603C; --sky:#A9CCE8; --wine:#4E1B30; --ink:#191019; --line:#191019;
-  --shadow:6px 6px 0 var(--ink); --shadow-sm:3px 3px 0 var(--ink); --r:22px;
+  --bubblegum:#F4C9D6; --bubblegum-deep:#E7A5BA; --cream:#FBF5E7; --lime:#E3C94B;
+  --coral:#D6472E; --sky:#AEC8E6; --wine:#5E1A1E; --ink:#4A1E22; --line:#9A5850;
+  --olive:#8C8A3E; --butter:#F2DC96; --blush:#F7DAE0; --peach:#EEB5A3;
+  --shadow:3px 4px 0 rgba(74,30,34,.16); --shadow-sm:2px 2px 0 rgba(74,30,34,.16); --r:20px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  font-family:'DM Sans',sans-serif; background:var(--bubblegum); color:var(--ink); min-height:100vh;
+  font-family:'Poppins',sans-serif; background:var(--bubblegum); color:var(--ink); min-height:100vh;
   -webkit-font-smoothing:antialiased;
   background-image:radial-gradient(circle at 12% 18%, rgba(255,255,255,.35) 0 2px, transparent 2px),
                    radial-gradient(circle at 78% 62%, rgba(255,255,255,.3) 0 2px, transparent 2px);
@@ -34,9 +35,9 @@ input,textarea,select{font-family:inherit}
 
 .topbar{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px clamp(16px,4vw,40px); background:var(--cream); border-bottom:3px solid var(--ink); position:sticky; top:0; z-index:50; flex-wrap:wrap}
 .brand{display:flex; align-items:center; gap:10px; flex-shrink:0}
-.brand .logo{font-family:'Fraunces',serif; font-weight:700; font-size:26px; letter-spacing:-.02em}
+.brand .logo{font-family:'Poppins',sans-serif; font-weight:700; font-size:26px; letter-spacing:-.02em}
 .brand .logo b{color:var(--coral)}
-.brand .tag{font-family:'Caveat',cursive; font-size:20px; color:var(--wine); transform:rotate(-4deg); font-weight:600}
+.brand .tag{font-family:'Poppins',sans-serif; font-size:20px; color:var(--wine); transform:rotate(-4deg); font-weight:600}
 .top-actions{display:flex; align-items:center; gap:10px; flex-wrap:wrap}
 .now-booking{background:var(--lime); border:2.5px solid var(--ink); border-radius:100px; padding:6px 15px; font-weight:700; font-size:11px; letter-spacing:.05em; text-transform:uppercase; box-shadow:var(--shadow-sm)}
 
@@ -53,9 +54,9 @@ main{max-width:1180px; margin:0 auto; padding:clamp(20px,4vw,44px) clamp(16px,4v
 @keyframes pop{from{opacity:0; transform:translateY(14px) scale(.99)}to{opacity:1; transform:none}}
 
 .page-head{margin-bottom:26px; position:relative}
-.eyebrow{font-family:'Caveat',cursive; font-size:26px; color:var(--wine); font-weight:700; transform:rotate(-2deg); display:inline-block}
-.page-head h1{font-family:'Fraunces',serif; font-size:clamp(30px,5vw,46px); line-height:1.02; letter-spacing:-.02em; margin-top:2px}
-.page-head h1 em{font-family:'Caveat',cursive; font-style:normal; color:var(--coral)}
+.eyebrow{font-family:'Poppins',sans-serif; font-size:26px; color:var(--wine); font-weight:700; transform:rotate(-2deg); display:inline-block}
+.page-head h1{font-family:'Poppins',sans-serif; font-size:clamp(30px,5vw,46px); line-height:1.02; letter-spacing:-.02em; margin-top:2px}
+.page-head h1 em{font-family:'Poppins',sans-serif; font-style:normal; color:var(--coral)}
 .page-head p{max-width:62ch; margin-top:8px; color:#4a3540; font-size:15px}
 
 .panel{background:var(--cream); border:3px solid var(--ink); border-radius:var(--r); box-shadow:var(--shadow); padding:22px}
@@ -81,15 +82,15 @@ textarea.inp{resize:vertical; min-height:70px}
 @media(max-width:820px){.stat-row{grid-template-columns:repeat(2,1fr)}}
 .stat{border:3px solid var(--ink); border-radius:18px; padding:16px; box-shadow:var(--shadow-sm); position:relative; overflow:hidden}
 .stat.pink{background:var(--bubblegum)} .stat.lime{background:var(--lime)} .stat.sky{background:var(--sky)} .stat.coral{background:var(--coral); color:#fff}
-.stat .num{font-family:'Fraunces',serif; font-size:40px; font-weight:700; line-height:1}
+.stat .num{font-family:'Poppins',sans-serif; font-size:40px; font-weight:700; line-height:1}
 .stat .lbl{font-weight:600; font-size:13px; margin-top:4px; text-transform:uppercase; letter-spacing:.03em}
 
 .hero-card{background:var(--wine); color:var(--cream); border:3px solid var(--ink); border-radius:var(--r); box-shadow:var(--shadow); padding:30px; position:relative; overflow:hidden; margin-bottom:22px}
-.hero-card h2{font-family:'Fraunces',serif; font-size:clamp(24px,4vw,38px); line-height:1.05; max-width:22ch}
-.hero-card h2 em{font-family:'Caveat',cursive; font-style:normal; color:var(--lime)}
-.hero-card .greet{font-family:'Caveat',cursive; font-size:24px; color:var(--bubblegum-deep); font-weight:700}
+.hero-card h2{font-family:'Poppins',sans-serif; font-size:clamp(24px,4vw,38px); line-height:1.05; max-width:22ch}
+.hero-card h2 em{font-family:'Poppins',sans-serif; font-style:normal; color:var(--lime)}
+.hero-card .greet{font-family:'Poppins',sans-serif; font-size:24px; color:var(--bubblegum-deep); font-weight:700}
 .hero-focus{margin-top:18px; display:flex; align-items:center; gap:10px; flex-wrap:wrap}
-.hero-focus label{font-family:'Caveat',cursive; font-size:22px; color:var(--lime); font-weight:700}
+.hero-focus label{font-family:'Poppins',sans-serif; font-size:22px; color:var(--lime); font-weight:700}
 .hero-focus input{flex:1; min-width:200px; border:2.5px solid var(--ink); border-radius:100px; padding:9px 16px; background:var(--cream); color:var(--ink); font-weight:600; font-size:14px}
 .hero-focus input:focus{outline:3px solid var(--lime); outline-offset:1px}
 
@@ -100,7 +101,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .ring circle{fill:none; stroke-width:12}
 .ring .bg{stroke:#EADFD0}
 .ring .fg{stroke:var(--coral); stroke-linecap:round; transition:stroke-dashoffset .8s cubic-bezier(.2,.9,.3,1.1)}
-.ring-num{font-family:'Fraunces',serif; font-size:28px; font-weight:700; line-height:1}
+.ring-num{font-family:'Poppins',sans-serif; font-size:28px; font-weight:700; line-height:1}
 .quick-cap{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
 .quick-cap select,.quick-cap input{border:2.5px solid var(--ink); border-radius:12px; padding:9px 12px; font-size:14px; background:#fff}
 .quick-cap input{flex:1; min-width:140px}
@@ -135,7 +136,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .day:hover{box-shadow:var(--shadow-sm)}
 .day.today{background:var(--bubblegum)}
 .day .dname{font-weight:700; font-size:12px; text-transform:uppercase; letter-spacing:.04em; display:flex; justify-content:space-between; align-items:center}
-.day .dnum{font-family:'Fraunces',serif; font-size:16px}
+.day .dnum{font-family:'Poppins',sans-serif; font-size:16px}
 .day .add-mini{border:2px dashed var(--ink); background:transparent; border-radius:9px; padding:5px; font-weight:700; font-size:12px; margin-top:auto; opacity:.55}
 .day .add-mini:hover{opacity:1; background:var(--lime)}
 .post-chip{border:2.5px solid var(--ink); border-radius:11px; padding:7px 8px; font-size:12px; font-weight:600; box-shadow:2px 2px 0 var(--ink); position:relative; line-height:1.25}
@@ -155,7 +156,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .agenda-day{border:3px solid var(--ink); border-radius:16px; background:#fff; padding:14px 16px; margin-bottom:14px; box-shadow:var(--shadow-sm)}
 .agenda-day.today{background:var(--bubblegum)}
 .agenda-day .adh{display:flex; align-items:baseline; gap:10px; margin-bottom:8px; flex-wrap:wrap}
-.agenda-day .adh b{font-family:'Fraunces',serif; font-size:20px}
+.agenda-day .adh b{font-family:'Poppins',sans-serif; font-size:20px}
 .agenda-day .adh small{font-weight:700; text-transform:uppercase; font-size:11px; letter-spacing:.04em; color:#7a6470}
 .aline{display:flex; align-items:center; gap:10px; padding:9px 0; border-top:1.5px dashed #d8cabd}
 .aline:first-of-type{border-top:none}
@@ -179,7 +180,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .cal-cell:hover{box-shadow:var(--shadow-sm)}
 .cal-cell.out{background:#F3EEE4; opacity:.55}
 .cal-cell.today{background:var(--bubblegum)}
-.cal-daynum{font-family:'Fraunces',serif; font-size:15px; font-weight:700; margin-bottom:6px; line-height:1}
+.cal-daynum{font-family:'Poppins',sans-serif; font-size:15px; font-weight:700; margin-bottom:6px; line-height:1}
 .cal-cell.today .cal-daynum{display:inline-block; background:var(--coral); color:#fff; border:2px solid var(--ink); border-radius:8px; padding:1px 8px}
 .cchip{font-size:11px; font-weight:600; border:2px solid var(--ink); border-radius:7px; padding:2px 5px; margin-bottom:4px; line-height:1.25; display:flex; gap:4px; align-items:center; background:#fff}
 .cchip .cl{white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; min-width:0}
@@ -205,7 +206,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .note-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px}
 .note{border:3px solid var(--ink); border-radius:8px; padding:16px; box-shadow:var(--shadow-sm); position:relative; min-height:150px; display:flex; flex-direction:column; background:#FFFDF5; transition:transform .14s}
 .note:hover{transform:rotate(-1deg) translateY(-3px)}
-.note h4{font-family:'Fraunces',serif; font-size:18px; margin-bottom:6px; padding-right:20px}
+.note h4{font-family:'Poppins',sans-serif; font-size:18px; margin-bottom:6px; padding-right:20px}
 .note .nbody{flex:1; font-size:14px; white-space:pre-wrap; color:#3a2a32}
 .note .nfoot{display:flex; align-items:center; justify-content:space-between; margin-top:12px; gap:8px}
 .note .del{position:absolute; top:10px; right:10px; border:none; background:none; opacity:.4; font-size:15px}
@@ -217,15 +218,15 @@ textarea.inp{resize:vertical; min-height:70px}
 .np-page{background:var(--cream); border:3px solid var(--ink); border-radius:var(--r); box-shadow:var(--shadow); padding:clamp(20px,4vw,40px); max-width:820px; margin:0 auto}
 .np-bar{display:flex; align-items:center; gap:10px; margin-bottom:18px; flex-wrap:wrap}
 .np-bar .saved{margin-left:auto; font-size:12.5px; color:#8a7480; font-weight:600}
-.np-title{width:100%; border:none; background:transparent; font-family:'Fraunces',serif; font-size:clamp(28px,5vw,42px); font-weight:700; letter-spacing:-.02em; padding:2px 0; line-height:1.05}
+.np-title{width:100%; border:none; background:transparent; font-family:'Poppins',sans-serif; font-size:clamp(28px,5vw,42px); font-weight:700; letter-spacing:-.02em; padding:2px 0; line-height:1.05}
 .np-title:focus{outline:none}
 .np-meta{display:flex; align-items:center; gap:10px; margin:8px 0 18px; flex-wrap:wrap; border-bottom:2.5px dashed var(--ink); padding-bottom:16px}
 .np-meta .lbl{font-size:12.5px; font-weight:700; color:#7a6470}
 .np-meta select{border:2.5px solid var(--ink); border-radius:100px; padding:6px 12px; font-size:13px; font-weight:600; background:#fff; max-width:230px}
 .np-section{margin-bottom:20px; position:relative; padding-right:20px}
-.np-h{width:100%; border:none; background:transparent; font-family:'Fraunces',serif; font-size:22px; font-weight:600; padding:2px 0 5px; border-bottom:2px dashed transparent; margin-bottom:6px}
+.np-h{width:100%; border:none; background:transparent; font-family:'Poppins',sans-serif; font-size:22px; font-weight:600; padding:2px 0 5px; border-bottom:2px dashed transparent; margin-bottom:6px}
 .np-h:focus{outline:none; border-bottom-color:var(--coral)}
-.np-b{width:100%; border:none; background:transparent; font-size:15px; line-height:1.7; resize:none; overflow:hidden; min-height:38px; color:#3a2a32; font-family:'DM Sans',sans-serif}
+.np-b{width:100%; border:none; background:transparent; font-size:15px; line-height:1.7; resize:none; overflow:hidden; min-height:38px; color:#3a2a32; font-family:'Poppins',sans-serif}
 .np-b:focus{outline:none}
 .np-rm{position:absolute; right:-4px; top:2px; border:none; background:none; opacity:0; color:var(--wine); font-size:13px; font-weight:700; cursor:pointer}
 .np-section:hover .np-rm{opacity:.45}
@@ -258,7 +259,7 @@ textarea.inp{resize:vertical; min-height:70px}
 @media(max-width:700px){.voice-col{grid-template-columns:1fr}}
 .voice-box{border:3px solid var(--ink); border-radius:16px; padding:16px; box-shadow:var(--shadow-sm)}
 .voice-box.do{background:#E5F5C9} .voice-box.dont{background:#FAD9D0}
-.voice-box h4{font-family:'Fraunces',serif; font-size:20px; margin-bottom:10px}
+.voice-box h4{font-family:'Poppins',sans-serif; font-size:20px; margin-bottom:10px}
 .voice-box ul{list-style:none; display:flex; flex-direction:column; gap:8px}
 .voice-box li{display:flex; gap:8px; font-size:14px; align-items:flex-start}
 .voice-box li span{flex-shrink:0}
@@ -269,7 +270,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .count-bar span.over{background:var(--coral); color:#fff}
 .hashset{border:3px solid var(--ink); border-radius:14px; padding:14px; box-shadow:var(--shadow-sm); margin-bottom:14px; background:#fff}
 .hashset .hh{display:flex; justify-content:space-between; align-items:center; margin-bottom:8px}
-.hashset .hh b{font-family:'Fraunces',serif; font-size:17px}
+.hashset .hh b{font-family:'Poppins',sans-serif; font-size:17px}
 .hashset .tags{font-size:13.5px; color:var(--wine); font-weight:600; line-height:1.7}
 
 /* content plan list */
@@ -296,7 +297,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .kpi-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(215px,1fr)); gap:16px}
 .kpi-card{border:3px solid var(--ink); border-radius:16px; padding:16px; box-shadow:var(--shadow-sm); background:#fff; position:relative}
 .kpi-card .kn{font-weight:700; font-size:14px; margin-bottom:4px; padding-right:18px}
-.kpi-card .kv{font-family:'Fraunces',serif; font-size:28px; font-weight:700; line-height:1}
+.kpi-card .kv{font-family:'Poppins',sans-serif; font-size:28px; font-weight:700; line-height:1}
 .kpi-card .kt{font-size:12px; color:#7a6470; font-weight:600; margin:2px 0 10px}
 .kpi-card .rm{position:absolute; top:10px; right:10px; border:none; background:none; opacity:.35; font-size:14px}
 .kpi-card .rm:hover{opacity:1}
@@ -317,7 +318,7 @@ textarea.inp{resize:vertical; min-height:70px}
 .overlay{position:fixed; inset:0; background:rgba(78,27,48,.55); backdrop-filter:blur(3px); display:none; place-items:center; z-index:80; padding:20px}
 .overlay.show{display:grid}
 .modal{background:var(--cream); border:3px solid var(--ink); border-radius:var(--r); box-shadow:var(--shadow); width:100%; max-width:460px; padding:24px; position:relative; animation:pop .3s cubic-bezier(.2,.9,.3,1.2); max-height:90vh; overflow:auto}
-.modal h3{font-family:'Fraunces',serif; font-size:24px; margin-bottom:16px}
+.modal h3{font-family:'Poppins',sans-serif; font-size:24px; margin-bottom:16px}
 .modal .close{position:absolute; top:16px; right:16px; width:30px; height:30px; border-radius:50%; border:2.5px solid var(--ink); background:#fff; font-size:15px}
 .plat-pick{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px}
 .plat-pick button{border:2.5px solid var(--ink); border-radius:12px; width:44px; height:44px; font-size:20px; background:#fff}
@@ -328,43 +329,330 @@ textarea.inp{resize:vertical; min-height:70px}
 .kmanage-row{display:flex; align-items:center; gap:10px; border:2.5px solid var(--ink); border-radius:12px; padding:8px 12px; margin-bottom:10px; background:#fff}
 .kmanage-row .kname{flex:1; font-weight:700}
 
-.subhead{font-family:'Fraunces',serif; font-size:22px; margin:26px 0 14px; display:flex; align-items:center; gap:10px}
-.subhead .num{background:var(--coral); color:#fff; border:2.5px solid var(--ink); border-radius:8px; font-size:14px; padding:2px 9px; font-family:'DM Sans'}
+.subhead{font-family:'Poppins',sans-serif; font-size:22px; margin:26px 0 14px; display:flex; align-items:center; gap:10px}
+.subhead .num{background:var(--coral); color:#fff; border:2.5px solid var(--ink); border-radius:8px; font-size:14px; padding:2px 9px; font-family:'Poppins'}
 .empty{text-align:center; padding:30px; color:#8a7480; font-weight:600}
 .empty .big{font-size:40px; display:block; margin-bottom:8px}
-footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:20px; color:var(--wine); font-weight:600}
+footer{text-align:center; padding:30px; font-family:'Poppins',sans-serif; font-size:20px; color:var(--wine); font-weight:600}
 .helper{font-size:12.5px; color:#7a6470; margin-top:-8px; margin-bottom:12px}
 .copy-toast{position:fixed; bottom:26px; left:50%; transform:translateX(-50%) translateY(120px); background:var(--wine); color:var(--cream); border:3px solid var(--ink); border-radius:100px; padding:12px 24px; font-weight:700; box-shadow:var(--shadow); z-index:100; transition:transform .3s cubic-bezier(.2,.9,.3,1.3)}
 .copy-toast.show{transform:translateX(-50%) translateY(0)}
+
+/* ============================================================
+   ✷ makeover: "olive at studio" — softer, warmer, scalloped
+   ============================================================ */
+
+/* warm cream base with a soft pink gingham grid */
+body{
+  background:var(--cream); color:var(--ink);
+  background-image:
+    linear-gradient(0deg,  rgba(231,165,186,.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(231,165,186,.16) 1px, transparent 1px),
+    linear-gradient(0deg,  rgba(231,165,186,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(231,165,186,.09) 1px, transparent 1px);
+  background-size:112px 112px,112px 112px,28px 28px,28px 28px;
+}
+
+/* thin, warm outlines instead of thick black ones */
+.panel,.inp,.stat,.day,.cal-cell,.note,.idea,.swatch,.voice-box,.hashset,
+.plan-row,.today-row,.mini-item,.agenda-day,.kpi-card,.modal,.now-booking,
+.bar-track,.due-chip,.tagchip,.post-chip,.agenda-chip,.task-chip,.cchip,
+.count-bar span,.quick-cap select,.quick-cap input,.np-meta select,.np-page,
+.kmanage-row,.hero-focus input,.swatch .chip,.swatch .meta,.mini-item .plat,
+.plan-row .pl,.today-row .tp,.aline .tp,.stat,.task-item{
+  border-width:1.5px !important; border-color:var(--line) !important;
+}
+/* interactive edges stay a touch stronger + in deep ink */
+.btn,.tab,.check,.type-toggle button,.plat-pick button,
+.aline .mc,.task-chip .mc,.close{
+  border-width:1.6px !important; border-color:var(--ink) !important;
+}
+
+/* softer, quieter shadows everywhere */
+.panel{box-shadow:var(--shadow) !important; border-radius:22px;}
+.stat,.kpi-card,.voice-box,.hashset,.swatch,.agenda-day,.task-item,
+.post-chip,.agenda-chip,.task-chip,.learn,.np-page{
+  box-shadow:var(--shadow-sm) !important;
+}
+.stat,.day,.cal-cell,.kpi-card,.voice-box,.hashset,.now-booking{border-radius:18px;}
+.note,.idea{border-radius:14px;}
+.btn{box-shadow:var(--shadow-sm) !important;}
+.btn:hover{box-shadow:3px 3px 0 rgba(74,30,34,.18) !important; transform:translate(-1px,-1px);}
+.btn:active{box-shadow:1px 1px 0 rgba(74,30,34,.18) !important; transform:translate(1px,1px);}
+
+/* little accents in the retro palette */
+.eyebrow{color:var(--coral)}
+.brand .logo b{color:var(--coral)}
+.dashed,.np-meta,.np-add{border-color:var(--line) !important}
+
+/* dashed dividers softened to warm wine */
+.np-meta{border-bottom-color:var(--line) !important}
+
+/* ---- signature: scalloped hero card ---- */
+.hero-card{
+  position:relative; z-index:0;
+  background:transparent !important; border:none !important;
+  box-shadow:none !important; overflow:visible !important;
+  padding:36px 34px !important;
+}
+.hero-card::before{
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:var(--wine); --s:15px;
+  -webkit-mask:
+    radial-gradient(var(--s) at 50% var(--s),#000 98%,#0000) 0 0/calc(2*var(--s)) 100% repeat-x,
+    radial-gradient(var(--s) at 50% calc(100% - var(--s)),#000 98%,#0000) 0 100%/calc(2*var(--s)) 100% repeat-x,
+    radial-gradient(var(--s) at var(--s) 50%,#000 98%,#0000) 0 0/100% calc(2*var(--s)) repeat-y,
+    radial-gradient(var(--s) at calc(100% - var(--s)) 50%,#000 98%,#0000) 100% 0/100% calc(2*var(--s)) repeat-y,
+    linear-gradient(#000 0 0) center/calc(100% - 2*var(--s)) calc(100% - 2*var(--s)) no-repeat;
+  mask:
+    radial-gradient(var(--s) at 50% var(--s),#000 98%,#0000) 0 0/calc(2*var(--s)) 100% repeat-x,
+    radial-gradient(var(--s) at 50% calc(100% - var(--s)),#000 98%,#0000) 0 100%/calc(2*var(--s)) 100% repeat-x,
+    radial-gradient(var(--s) at var(--s) 50%,#000 98%,#0000) 0 0/100% calc(2*var(--s)) repeat-y,
+    radial-gradient(var(--s) at calc(100% - var(--s)) 50%,#000 98%,#0000) 100% 0/100% calc(2*var(--s)) repeat-y,
+    linear-gradient(#000 0 0) center/calc(100% - 2*var(--s)) calc(100% - 2*var(--s)) no-repeat;
+  filter:
+    drop-shadow(1.5px 0 0 var(--ink)) drop-shadow(-1.5px 0 0 var(--ink))
+    drop-shadow(0 1.5px 0 var(--ink)) drop-shadow(0 -1.5px 0 var(--ink));
+}
+
+/* accessibility niceties */
+:focus-visible{outline:3px solid var(--lime); outline-offset:2px}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important}
+}
+
+/* ---- Poppins polish: clean geometric hierarchy ---- */
+body{letter-spacing:.005em}
+.page-head h1,.hero-card h2,.brand .logo,.np-title,.stat .num{letter-spacing:-.02em; font-weight:700}
+.eyebrow{
+  transform:none; font-weight:700; font-size:13px;
+  text-transform:uppercase; letter-spacing:.16em;
+  color:var(--coral); display:inline-block; margin-bottom:2px;
+}
+.page-head h1 em,.hero-card h2 em{font-style:italic; font-weight:700}
+.brand .tag{transform:none; font-style:italic; font-weight:500; font-size:14px}
+.hero-card .greet{font-weight:600; font-size:18px}
+#monthLabel{font-size:20px !important; font-weight:700}
+footer{font-style:italic; font-weight:500; font-size:16px}
+
+/* ---- feature updates: ideas / notes editor / task detail ---- */
+/* Idea box — clean Notion-like cards (no pin, no rotate, no color rotation) */
+.idea{background:#fff !important; border-radius:14px; box-shadow:var(--shadow-sm) !important; min-height:0; padding:15px 16px 32px}
+.idea:hover{transform:none}
+.idea .pin{display:none}
+.idea .body{font-weight:500}
+.idea-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+
+/* Task detail affordance */
+.task-item .tbody{flex:1; min-width:0; cursor:pointer}
+.task-item .tbody:hover .ttext{text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:2px}
+.task-item.done .tbody:hover .ttext{text-decoration:line-through}
+.tdescp{font-size:12.5px; color:#8a7480; margin-top:3px; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical}
+#tdStatusToggle button.on{background:var(--coral); color:#fff}
+
+/* Notes rich-text editor (Notion-style) */
+.np-toolbar{position:sticky; top:116px; z-index:12; display:flex; flex-wrap:wrap; gap:6px; align-items:center;
+  background:var(--cream); border:1.5px solid var(--line); border-radius:14px; padding:8px 10px; margin:0 0 18px; box-shadow:var(--shadow-sm)}
+.np-toolbar button{border:1.5px solid var(--line); background:#fff; border-radius:9px; padding:5px 11px; font-size:13px; font-weight:600; color:var(--ink); cursor:pointer; line-height:1.1}
+.np-toolbar button:hover{background:var(--lime)}
+.np-toolbar .sep{width:1px; height:20px; background:var(--line); opacity:.45; margin:0 3px}
+.np-b{width:100%; min-height:42px; font-size:15px; line-height:1.7; color:#3a2a32; outline:none; padding:4px 0; font-family:'Poppins',sans-serif}
+.np-b:empty:before{content:attr(data-ph); color:#b7a79d; pointer-events:none}
+.np-b h2{font-size:24px; font-weight:700; margin:8px 0 4px; letter-spacing:-.01em}
+.np-b h3{font-size:18px; font-weight:600; margin:8px 0 2px}
+.np-b p{margin:0 0 6px}
+.np-b ul,.np-b ol{margin:4px 0 8px; padding-left:22px}
+.np-b li{margin:2px 0}
+.np-b a{color:var(--wine); text-decoration:underline}
+.np-b b,.np-b strong{font-weight:700}
+
+/* Analytics: calmer */
+.learn{background:var(--sky)}
+
+/* ---- left sidebar layout (playful theme, Notion-like) ---- */
+.shell{display:flex; align-items:flex-start; min-height:100vh}
+.sidebar{
+  width:252px; flex-shrink:0; position:sticky; top:0; height:100vh; overflow-y:auto;
+  background:var(--cream); border-right:2.5px solid var(--ink);
+  display:flex; flex-direction:column; gap:10px; padding:20px 14px; z-index:40;
+}
+.side-top{display:flex; align-items:center; justify-content:space-between; gap:8px}
+.sidebar .brand{padding:2px 6px; gap:8px}
+.sidebar .brand .logo{font-size:22px}
+.side-close{display:none; width:32px; height:32px; border-radius:9px; border:1.6px solid var(--ink); background:#fff; font-size:14px; place-items:center; cursor:pointer; flex-shrink:0}
+.main-wrap{flex:1; min-width:0}
+.main-wrap main{max-width:1040px}
+
+/* nav container */
+nav.tabs{
+  position:static !important; top:auto !important;
+  flex-direction:column; flex-wrap:nowrap; align-items:stretch;
+  gap:8px; padding:8px 0 0; background:transparent; border-bottom:none;
+}
+
+/* collapsible groups (the dropdowns) */
+.side-group{display:flex; flex-direction:column; gap:5px}
+.side-grouphead{display:flex; align-items:center; gap:7px; width:100%; background:transparent; border:none;
+  color:#9a7d76; font-weight:700; font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+  padding:6px 8px 2px; cursor:pointer; text-align:left}
+.side-grouphead:hover{color:var(--wine)}
+.side-grouphead .chev{font-size:9px; transition:transform .2s; display:inline-block}
+.side-group:not(.open) .chev{transform:rotate(-90deg)}
+.side-group:not(.open) .side-groupbody{display:none}
+.side-groupbody{display:flex; flex-direction:column; gap:5px}
+
+.sidebar .tab{width:100%; justify-content:flex-start; font-size:14.5px; padding:9px 13px; border-color:var(--line) !important}
+.sidebar .tab .ico{width:20px; text-align:center}
+.sidebar .tab:hover{transform:none; box-shadow:var(--shadow-sm)}
+.sidebar .tab.active{background:var(--coral); color:#fff; border-color:var(--ink) !important}
+
+/* konteks rows inside the dropdown */
+.side-k{display:flex; align-items:center; gap:9px; padding:7px 12px; border-radius:10px; font-size:14px; font-weight:600}
+.side-k:hover{background:#fff}
+.side-manage{width:100%; text-align:left; background:transparent; border:1.5px dashed var(--line); border-radius:10px;
+  padding:7px 12px; font-size:13px; font-weight:600; color:var(--wine); cursor:pointer; margin-top:2px}
+.side-manage:hover{background:#fff}
+
+/* bottom status */
+.side-actions{margin-top:auto; display:flex; flex-direction:column; gap:8px; border-top:2px dashed var(--line); padding-top:14px}
+.side-actions .now-booking{width:100%; text-align:center}
+
+/* hamburger + drawer backdrop (mobile only) */
+.side-toggle{display:none; align-items:center; gap:7px; position:fixed; top:12px; left:12px; z-index:55;
+  border:1.6px solid var(--ink); background:var(--lime); border-radius:100px; padding:8px 14px; font-weight:700; font-size:14px; box-shadow:var(--shadow-sm); cursor:pointer}
+.side-backdrop{display:none}
+.np-toolbar{top:10px}
+
+/* responsive: sidebar becomes a slide-in LEFT drawer (not a top strip) */
+@media(max-width:900px){
+  .sidebar{position:fixed; left:0; top:0; height:100dvh; width:274px; transform:translateX(-100%);
+    transition:transform .28s cubic-bezier(.2,.9,.3,1.1); box-shadow:10px 0 30px rgba(74,30,34,.22); z-index:70}
+  .sidebar.open{transform:none}
+  .side-close{display:grid}
+  .side-toggle{display:inline-flex}
+  .side-backdrop.show{display:block; position:fixed; inset:0; background:rgba(74,30,34,.42); z-index:60}
+  .main-wrap main{padding-top:66px}
+  .np-toolbar{top:66px}
+}
+/* ---- collapse-to-icons (desktop) + clickable contexts ---- */
+.side-collapse{display:grid; place-items:center; width:30px; height:30px; border-radius:9px; border:1.6px solid var(--ink); background:#fff; cursor:pointer; flex-shrink:0; font-size:0}
+.side-collapse::before{content:"«"; font-size:15px; font-weight:700; color:var(--ink)}
+.side-collapse:hover{background:var(--lime)}
+
+/* contexts as clickable filter rows */
+.side-k{display:flex; align-items:center; gap:9px; width:100%; text-align:left; background:transparent; border:none; padding:7px 12px; border-radius:10px; font-size:14px; font-weight:600; color:var(--ink); cursor:pointer}
+.side-k:hover{background:#fff}
+.side-k.on{background:var(--blush); box-shadow:inset 0 0 0 1.5px var(--line)}
+.side-klbl{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+
+/* collapsed icon rail (desktop only) */
+@media(min-width:901px){
+  body.sb-collapsed .sidebar{width:72px; padding:18px 9px; gap:8px}
+  body.sb-collapsed .side-top{flex-direction:column; gap:10px; align-items:center}
+  body.sb-collapsed .brand{padding:0}
+  body.sb-collapsed .brand .logo{font-size:0}
+  body.sb-collapsed .brand .logo::after{content:"✷"; font-size:22px; color:var(--coral)}
+  body.sb-collapsed .side-collapse::before{content:"»"}
+  body.sb-collapsed .side-grouphead{display:none}
+  body.sb-collapsed .side-group + .side-group{border-top:2px dashed var(--line); margin-top:6px; padding-top:8px}
+  body.sb-collapsed .sidebar .tab{justify-content:center; padding:10px 0; font-size:0}
+  body.sb-collapsed .sidebar .tab .ico{font-size:18px; width:auto}
+  body.sb-collapsed .side-k{justify-content:center; padding:8px 0}
+  body.sb-collapsed .side-klbl{display:none}
+  body.sb-collapsed .side-manage{font-size:0; padding:8px 0; text-align:center; border:none}
+  body.sb-collapsed .side-manage::before{content:"⚙️"; font-size:16px}
+  body.sb-collapsed .side-actions{display:none}
+}
+@media(max-width:900px){ .side-collapse{display:none} }
+
+/* keep grids from forcing horizontal overflow on small screens */
+.grid{min-width:0}
+.grid > *{min-width:0}
+.mini-item, .mini-item .txt{min-width:0}
+.two-col > *{min-width:0}
+
+/* ---- Kotak Tautan (links hub) ---- */
+.lk-row{display:flex; gap:8px; align-items:center; margin-bottom:8px}
+.lk-row .lk-type-in{max-width:160px; margin-bottom:0}
+.lk-row .lk-url-in{flex:1; margin-bottom:0}
+.lk-rowrm{border:1.5px solid var(--line); background:#fff; border-radius:9px; width:36px; height:40px; flex-shrink:0; cursor:pointer; font-size:13px; color:var(--ink)}
+.lk-rowrm:hover{background:#FAD9D0}
+
+.lk-card{border:1.5px solid var(--line); border-radius:16px; background:#fff; box-shadow:var(--shadow-sm); margin-bottom:12px; overflow:hidden}
+.lk-head{display:flex; align-items:center; gap:12px; padding:14px 16px; cursor:pointer}
+.lk-head:hover{background:#FBF5E7}
+.lk-headmain{flex:1; min-width:0}
+.lk-headmain b{font-size:16px; font-weight:700}
+.lk-desc{font-size:13px; color:#7a6470; margin-top:2px}
+.lk-count{font-size:12px; font-weight:700; border:1.5px solid var(--line); border-radius:100px; padding:2px 10px; white-space:nowrap; background:var(--cream); flex-shrink:0}
+.lk-chev{font-size:12px; transition:transform .2s; flex-shrink:0; color:var(--wine)}
+.lk-card:not(.open) .lk-chev{transform:rotate(-90deg)}
+.lk-card:not(.open) .lk-body{display:none}
+.lk-body{padding:6px 16px 16px}
+.lk-group{display:flex; gap:11px; align-items:flex-start; padding:10px 0; border-bottom:1.5px dashed #ece0d3}
+.lk-group:first-child{border-top:1.5px dashed var(--line)}
+.lk-group:last-of-type{border-bottom:none}
+.lk-type{flex-shrink:0; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.04em; background:var(--blush); border:1.5px solid var(--line); border-radius:100px; padding:4px 11px; margin-top:2px}
+.lk-pills{display:flex; flex-wrap:wrap; gap:7px; min-width:0}
+.lk-pill{display:inline-flex; align-items:center; gap:4px; border:1.6px solid var(--ink); background:var(--cream); border-radius:100px; padding:5px 12px; font-size:13px; font-weight:600; color:var(--ink); text-decoration:none; box-shadow:var(--shadow-sm); max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.lk-pill:hover{background:var(--lime); transform:translateY(-1px)}
+.lk-actions{display:flex; gap:8px; margin-top:14px}
+
+/* compact search + category dropdown */
+.lk-toolbar{display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap; align-items:center}
+.lk-search{flex:1; min-width:180px; border:1.5px solid var(--line); border-radius:100px; padding:9px 15px; font-size:14px; background:#fff}
+.lk-search:focus{outline:3px solid var(--lime); outline-offset:1px}
+.lk-catfilter{border:1.5px solid var(--line); border-radius:100px; padding:9px 14px; font-size:13.5px; font-weight:600; background:#fff; max-width:210px; color:var(--ink); cursor:pointer}
+.lk-catfilter:focus{outline:3px solid var(--lime); outline-offset:1px}
+@media(max-width:560px){ .lk-row{flex-wrap:wrap} .lk-row .lk-type-in{max-width:none; flex:1 1 100%} .lk-group{flex-direction:column; gap:6px} .lk-search{min-width:0} .lk-catfilter{max-width:none; flex:1 1 100%} }
 </style>
 </head>
 <body>
 
-<div class="ticker"><div class="track" id="track"></div></div>
+<div class="shell">
 
-<header class="topbar">
-  <div class="brand">
-    <div class="logo">Ruang <b>Rasya</b> ✷</div>
-    <div class="tag">produktif + studio sosmed</div>
+<div class="side-backdrop" id="sideBackdrop" onclick="toggleSidebar(false)"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="side-top">
+    <div class="brand"><div class="logo">Ruang <b>Rasya</b> ✷</div></div>
+    <button class="side-collapse" onclick="toggleCollapse()" aria-label="Ciutkan menu"></button>
+    <button class="side-close" onclick="toggleSidebar(false)" aria-label="Tutup menu">✕</button>
   </div>
-  <div class="top-actions">
-    <button class="btn ghost sm" onclick="openKmanage()">⚙️ Atur Konteks</button>
-    <div class="now-booking" id="cloudBadge" style="background:#E4E4E4">☁︎ …</div>
+
+  <nav class="tabs" id="tabs">
+    <div class="side-group open">
+      <button class="side-grouphead" onclick="toggleGroup(this)"><span class="chev">▾</span> Ruang kerja</button>
+      <div class="side-groupbody">
+        <button class="tab active" data-v="home"><span class="ico">✦</span> Homepage</button>
+        <button class="tab" data-v="planner"><span class="ico">🗓️</span> Calendar</button>
+        <button class="tab" data-v="tasks"><span class="ico">✓</span> Tasks</button>
+      </div>
+    </div>
+    <div class="side-group open">
+      <button class="side-grouphead" onclick="toggleGroup(this)"><span class="chev">▾</span> Studio konten</button>
+      <div class="side-groupbody">
+        <button class="tab" data-v="content"><span class="ico">📷</span> Content Plan</button>
+        <button class="tab" data-v="ideas"><span class="ico">💡</span> Idea Box</button>
+        <button class="tab" data-v="notes"><span class="ico">📝</span> Notes</button>
+        <button class="tab" data-v="analytics"><span class="ico">📊</span> Analytics</button>
+        <button class="tab" data-v="links"><span class="ico">🔗</span> Tautan</button>
+      </div>
+    </div>
+    <div class="side-group open">
+      <button class="side-grouphead" onclick="toggleGroup(this)"><span class="chev">▾</span> Konteks</button>
+      <div class="side-groupbody" id="sideKonteks"></div>
+    </div>
+  </nav>
+
+  <div class="side-actions">
     <div class="now-booking" id="dateBadge">—</div>
+    <div class="now-booking" id="cloudBadge" style="background:#E4E4E4">☁︎ …</div>
   </div>
-</header>
+</aside>
 
-<nav class="tabs" id="tabs">
-  <button class="tab active" data-v="home"><span class="ico">✦</span> Homepage</button>
-  <button class="tab" data-v="planner"><span class="ico">🗓️</span> Calendar</button>
-  <button class="tab" data-v="tasks"><span class="ico">✓</span> Tasks</button>
-  <button class="tab" data-v="content"><span class="ico">📷</span> Content Plan</button>
-  <button class="tab" data-v="ideas"><span class="ico">💡</span> Idea Box</button>
-  <button class="tab" data-v="notes"><span class="ico">📝</span> Notes</button>
-  <button class="tab" data-v="analytics"><span class="ico">📊</span> Analytics</button>
-  <button class="tab" data-v="brand"><span class="ico">🎨</span> Brand Kit</button>
-</nav>
-
+<div class="main-wrap">
+<button class="side-toggle" onclick="toggleSidebar(true)" aria-label="Buka menu">☰ Menu</button>
 <main>
 
 <!-- HOME -->
@@ -380,28 +668,17 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
     </div>
   </div>
 
-  <div class="two-col">
-    <div class="panel">
-      <div class="subhead" style="margin-top:0">Progress hari ini</div>
-      <div class="ring-wrap">
-        <svg class="ring" viewBox="0 0 100 100">
-          <circle class="bg" cx="50" cy="50" r="42"></circle>
-          <circle class="fg" id="ringFg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"></circle>
-        </svg>
-        <div>
-          <div class="ring-num" id="ringNum">0/0</div>
-          <div class="helper" id="ringSub" style="margin:5px 0 0">—</div>
-        </div>
+  <div class="panel" style="margin-bottom:22px">
+    <div class="subhead" style="margin-top:0">Progress hari ini</div>
+    <div class="ring-wrap">
+      <svg class="ring" viewBox="0 0 100 100">
+        <circle class="bg" cx="50" cy="50" r="42"></circle>
+        <circle class="fg" id="ringFg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"></circle>
+      </svg>
+      <div>
+        <div class="ring-num" id="ringNum">0/0</div>
+        <div class="helper" id="ringSub" style="margin:5px 0 0">—</div>
       </div>
-    </div>
-    <div class="panel">
-      <div class="subhead" style="margin-top:0">Tambah cepat ✍️</div>
-      <div class="quick-cap">
-        <select id="qcType"><option value="task">Tugas</option><option value="idea">Ide</option><option value="note">Catatan</option></select>
-        <input id="qcInput" placeholder="ketik lalu Enter..." onkeydown="if(event.key==='Enter')quickAdd()">
-        <button class="btn sm" onclick="quickAdd()">+ Tambah</button>
-      </div>
-      <p class="helper" style="margin-top:14px">Cepet-cepet catat dulu, rapikan nanti di halamannya. 🙌</p>
     </div>
   </div>
 
@@ -422,9 +699,9 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
 <!-- PLANNER -->
 <section class="view" id="v-planner">
   <div class="page-head">
-    <span class="eyebrow">your month at a glance</span>
-    <h1>Content <em>calendar</em></h1>
-    <p>Kalender penuh 1 bulan — meeting, jadwal konten, dan to-do semua nongol di sini sesuai tanggalnya. Klik tanggal buat nambah, panah buat ganti bulan.</p>
+    <span class="eyebrow">meeting • konten • tugas</span>
+    <h1>Kalender <em>lengkap</em></h1>
+    <p>Semua jadwalmu jadi satu — meeting, konten, dan to-do nongol di sini sesuai tanggalnya. Klik tanggal buat nambah, panah buat ganti bulan.</p>
   </div>
   <div class="view-toggle" id="pvToggle">
     <button class="btn sm coral" data-pv="month" onclick="setPlannerView('month')">🗓️ Bulan</button>
@@ -436,7 +713,7 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
       <button class="btn ghost sm" onclick="shiftMonth(1)">Bulan depan →</button>
       <button class="btn sm" onclick="shiftMonth(0)">Hari ini</button>
     </div>
-    <div id="monthLabel" style="font-family:'Caveat',cursive; font-size:24px; color:var(--wine); font-weight:700"></div>
+    <div id="monthLabel" style="font-family:'Poppins',sans-serif; font-size:24px; color:var(--wine); font-weight:700"></div>
   </div>
   <div id="calMonth" class="cal-scroll"></div>
   <div id="plannerBody" style="display:none"></div>
@@ -515,8 +792,7 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
     <h1>Idea <em>box</em></h1>
     <p>Simpan setiap ide random — hook, tren, referensi. Kasih tag & konteks biar gampang dicari.</p>
   </div>
-  <div class="panel" style="margin-bottom:22px; position:relative">
-    <span class="sticker" style="top:-16px; right:20px">💡</span>
+  <div class="panel" style="margin-bottom:22px">
     <div class="grid g-2" style="gap:0 20px">
       <div>
         <label class="f">Ide-mu</label>
@@ -529,7 +805,7 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
         <input class="inp" id="ideaTags" placeholder="reels, tren, edukasi">
         <label class="f">Link referensi (opsional)</label>
         <input class="inp" id="ideaLink" placeholder="https://...">
-        <button class="btn" onclick="addIdea()">📌 Tempel ide</button>
+        <button class="btn" onclick="addIdea()">+ Simpan ide</button>
       </div>
     </div>
   </div>
@@ -562,7 +838,7 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
   <div class="learn">📚 <b>Engagement rate</b> = (likes + komentar + share + save) ÷ reach × 100%. Makin tinggi, makin nyangkut kontenmu ke audiens.</div>
   <div class="metric-row" id="metricRow"></div>
 
-  <div class="subhead"><span class="num">01</span> KPI review</div>
+  <div class="subhead">KPI review</div>
   <div class="panel" style="margin-bottom:22px">
     <div class="kpi-grid" id="kpiGrid"></div>
     <div style="border-top:2.5px dashed var(--ink); margin-top:18px; padding-top:16px; display:flex; gap:10px; flex-wrap:wrap; align-items:flex-end">
@@ -574,10 +850,10 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
     </div>
   </div>
 
-  <div class="subhead"><span class="num">02</span> Reach per konten</div>
+  <div class="subhead">Reach per konten <span style="font-weight:400;font-size:13px;color:#8a7480;margin-left:auto">6 teratas</span></div>
   <div class="panel" style="margin-bottom:22px"><div class="chart" id="reachChart"></div></div>
 
-  <div class="subhead"><span class="num">03</span> Detail performa</div>
+  <div class="subhead">Detail performa</div>
   <div class="panel" style="overflow-x:auto; margin-bottom:22px">
     <table class="perf-table">
       <thead><tr><th>Konten</th><th>Platform</th><th class="num">Reach</th><th class="num">Likes</th><th class="num">Kom</th><th class="num">Share</th><th class="num">Save</th><th>ER</th><th></th></tr></thead>
@@ -605,38 +881,38 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
   </div>
 </section>
 
-<!-- BRAND -->
-<section class="view" id="v-brand">
+<!-- LINKS -->
+<section class="view" id="v-links">
   <div class="page-head">
-    <span class="eyebrow">stay on brand</span>
-    <h1>Brand <em>kit</em></h1>
-    <p>Identitas brand di satu tempat. Klik warna buat copy kode hex-nya.</p>
+    <span class="eyebrow">akses cepat</span>
+    <h1>Kotak <em>tautan</em></h1>
+    <p>Simpan semua link yang sering kamu buka. Kelompokkan per kebutuhan (Canva, Website, Excel, dll), lalu klik langsung buka di tab baru.</p>
   </div>
+
   <div class="panel" style="margin-bottom:22px">
-    <label class="f">Nama brand</label>
-    <input class="inp" id="brandName" placeholder="cth: double take agency" style="max-width:400px">
-    <button class="btn sm ghost" onclick="saveBrandName()">Simpan nama</button>
-  </div>
-  <div class="subhead"><span class="num">01</span> Palet warna</div>
-  <div class="panel" style="margin-bottom:22px">
-    <div class="swatch-grid" id="swatchGrid"></div>
-    <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:flex-end; margin-top:18px; border-top:2.5px dashed var(--ink); padding-top:18px">
-      <div><label class="f">Warna baru</label><input type="color" id="newColor" value="#F0603C" style="width:56px; height:44px; border:2.5px solid var(--ink); border-radius:10px; padding:2px; background:#fff"></div>
-      <div style="flex:1; min-width:140px"><label class="f">Nama warna</label><input class="inp" id="colorName" placeholder="cth: Coral Pop" style="margin-bottom:0"></div>
-      <button class="btn sm" onclick="addColor()">+ Tambah</button>
+    <div class="subhead" style="margin-top:0" id="lkFormTitle">Tambah kumpulan link</div>
+    <label class="f">Judul</label>
+    <input class="inp" id="lkTitle" placeholder="cth: Poster Moody Turns Two">
+    <label class="f">Keterangan <span style="font-weight:400;color:#7a6470">(opsional)</span></label>
+    <textarea class="inp" id="lkDesc" placeholder="Deskripsi singkat soal kumpulan link ini..."></textarea>
+    <label class="f">Link-link <span style="font-weight:400;color:#7a6470">(kasih kategori biar rapi)</span></label>
+    <div id="lkRows"></div>
+    <button class="btn sm ghost" onclick="addLinkRow()" style="margin-top:2px">+ Baris link</button>
+    <datalist id="lkTypes">
+      <option>Canva</option><option>Website</option><option>Excel</option><option>Google Drive</option>
+      <option>Figma</option><option>Instagram</option><option>YouTube</option><option>Dokumen</option><option>Folder</option>
+    </datalist>
+    <div style="display:flex; gap:10px; margin-top:16px">
+      <button class="btn" id="lkSaveBtn" onclick="saveLink()">+ Simpan</button>
+      <button class="btn sm ghost" id="lkCancelBtn" onclick="resetLinkForm()" style="display:none">Batal</button>
     </div>
   </div>
-  <div class="subhead"><span class="num">02</span> Tone of voice</div>
-  <div class="voice-col">
-    <div class="voice-box do">
-      <h4>✅ Lakukan</h4><ul id="voiceDo"></ul>
-      <div style="display:flex; gap:8px; margin-top:12px"><input class="inp" id="doInput" placeholder="cth: ramah & santai" style="margin:0"><button class="btn sm" onclick="addVoice('do')">+</button></div>
-    </div>
-    <div class="voice-box dont">
-      <h4>🚫 Hindari</h4><ul id="voiceDont"></ul>
-      <div style="display:flex; gap:8px; margin-top:12px"><input class="inp" id="dontInput" placeholder="cth: terlalu kaku" style="margin:0"><button class="btn sm" onclick="addVoice('dont')">+</button></div>
-    </div>
+
+  <div class="lk-toolbar">
+    <input class="lk-search" id="lkSearch" placeholder="🔍 Cari judul, kategori, atau link…" oninput="renderLinks()">
+    <select class="lk-catfilter" id="lkCatFilter" onchange="renderLinks()"><option value="">Semua kategori</option></select>
   </div>
+  <div id="linkList"></div>
 </section>
 
 <!-- NOTE PAGE (full page, notion-style) -->
@@ -652,14 +928,30 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
       <span class="lbl">Konteks:</span>
       <select id="npK" onchange="noteBuf.kid=this.value; saveNotesLive()"></select>
     </div>
+    <div class="np-toolbar" id="npToolbar">
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmt('bold')" title="Tebal"><b>B</b></button>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmt('italic')" title="Miring"><i>I</i></button>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmt('underline')" title="Garis bawah"><u>U</u></button>
+      <span class="sep"></span>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmtBlock('h2')" title="Judul besar">Judul</button>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmtBlock('h3')" title="Sub-judul">Sub</button>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmtBlock('p')" title="Teks biasa">Teks</button>
+      <span class="sep"></span>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmt('insertUnorderedList')" title="Poin">•&nbsp;List</button>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmt('insertOrderedList')" title="Nomor">1.&nbsp;List</button>
+      <span class="sep"></span>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmtHilite()" title="Stabilo">🖊 Stabilo</button>
+      <button type="button" onmousedown="event.preventDefault()" onclick="fmt('removeFormat')" title="Bersihkan format">⌫ Bersih</button>
+    </div>
     <div id="npSections"></div>
     <button class="np-add" onclick="addNoteSection()">+ Tambah bagian</button>
   </div>
 </section>
 
 </main>
-
 <footer>satu meja buat semua chaos ♡</footer>
+</div><!-- /main-wrap -->
+</div><!-- /shell -->
 <div class="copy-toast" id="toast">disalin! ✦</div>
 
 <!-- entry modal -->
@@ -716,6 +1008,32 @@ footer{text-align:center; padding:30px; font-family:'Caveat',cursive; font-size:
   </div>
 </div>
 
+<!-- task detail / edit modal -->
+<div class="overlay" id="taskOverlay">
+  <div class="modal">
+    <button class="close" onclick="closeTask()">✕</button>
+    <h3>Detail tugas</h3>
+    <label class="f">Judul tugas</label>
+    <input class="inp" id="tdText" placeholder="cth: Edit video reels">
+    <label class="f">Keterangan <span style="font-weight:400;color:#7a6470">(opsional)</span></label>
+    <textarea class="inp" id="tdDesc" style="min-height:90px" placeholder="Tambah detail, langkah, atau catatan…"></textarea>
+    <div style="display:flex; gap:10px; flex-wrap:wrap">
+      <div style="flex:1; min-width:130px"><label class="f">Konteks</label><select class="inp" id="tdK" style="margin-bottom:0"></select></div>
+      <div style="width:150px"><label class="f">Tenggat</label><input class="inp" id="tdDue" type="date" style="margin-bottom:0"></div>
+      <div style="width:110px"><label class="f">Jam</label><input class="inp" id="tdTime" type="time" style="margin-bottom:0"></div>
+    </div>
+    <label class="f" style="margin-top:14px">Status</label>
+    <div class="type-toggle" id="tdStatusToggle">
+      <button type="button" data-done="false" onclick="setTaskDone(false)">◻ Belum selesai</button>
+      <button type="button" data-done="true" onclick="setTaskDone(true)">✓ Selesai</button>
+    </div>
+    <div style="display:flex; gap:10px; margin-top:2px">
+      <button class="btn" style="flex:1" onclick="saveTask()">Simpan</button>
+      <button class="btn sm" style="background:#FAD9D0" onclick="delTaskFromModal()">🗑️ Hapus</button>
+    </div>
+  </div>
+</div>
+
 <script>
 const DB={get:(k,d)=>{try{const v=localStorage.getItem('rk_'+k); return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{localStorage.setItem('rk_'+k,JSON.stringify(v)); if(typeof schedulePush==='function' && !applyingRemote) schedulePush();}};
 
@@ -739,6 +1057,13 @@ let colors=DB.get('colors',[{name:'Bubblegum',hex:'#F6C9DF'},{name:'Cream',hex:'
 let voice=DB.get('voice',{do:['Ramah & santai','Pakai emoji secukupnya','Ngajak ngobrol (bukan ngiklan)'],dont:['Terlalu formal / kaku','Kebanyakan istilah teknis','Hard-selling tiap post']});
 let hashSets=DB.get('hashSets',[{name:'Brand',tags:'#doubletake #creativeagency #genzmarketing'},{name:'Komunitas',tags:'#socialmediatips #contentcreator #marketingindonesia'}]);
 let brand=DB.get('brand',{name:'brandmu'});
+let links=DB.get('links',[
+  {id:'lk1',title:'Poster Moody Turns Two',desc:'Semua aset buat kampanye ultah ke-2 Moody.',items:[
+    {type:'Canva',url:'https://www.canva.com/'},
+    {type:'Website',url:'https://www.example.com/'},
+    {type:'Excel',url:'https://www.office.com/'}
+  ]}
+]);
 let perf=DB.get('perf',[
   {id:'perf1',title:'Reels a day in my life',plat:'ig',date:'2026-07-14',reach:12400,likes:980,comments:64,shares:120,saves:210},
   {id:'perf2',title:'Carousel 5 kesalahan branding',plat:'ig',date:'2026-07-17',reach:8300,likes:640,comments:88,shares:75,saves:340},
@@ -756,7 +1081,7 @@ notes.forEach(n=>{ if(!Array.isArray(n.sections)){ n.sections = n.body ? [{id:'s
 
 let monthOffset=0, modalDate=null, modalPost=null, modalPlat='ig', entryType='konten';
 let ideaFilterTag=null, taskFilterK=null, noteFilterK=null;
-let plannerView='month';
+let plannerView=(window.innerWidth<=600)?'list':'month';
 let noteBuf=null, neIsNew=false;
 
 /* konteks helpers */
@@ -767,6 +1092,7 @@ function kOptions(sel){return '<option value="">— tanpa konteks —</option>'+
 function refreshKselects(){
   document.getElementById('taskK').innerHTML=kOptions();
   document.getElementById('ideaK').innerHTML=kOptions();
+  refreshSideKonteks();
 }
 function kFilterBar(containerId,current,fnName){
   const c=document.getElementById(containerId);
@@ -775,7 +1101,26 @@ function kFilterBar(containerId,current,fnName){
 }
 
 /* nav */
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b)go(b.dataset.v);});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b){go(b.dataset.v); if(window.innerWidth<=900) toggleSidebar(false);}});
+/* sidebar drawer + collapsible groups */
+function toggleSidebar(open){
+  document.getElementById('sidebar').classList.toggle('open',open);
+  document.getElementById('sideBackdrop').classList.toggle('show',open);
+}
+function toggleGroup(btn){ btn.parentElement.classList.toggle('open'); }
+function refreshSideKonteks(){
+  const el=document.getElementById('sideKonteks'); if(!el)return;
+  el.innerHTML = konteks.map(k=>`<button class="side-k ${taskFilterK===k.id?'on':''}" onclick="filterByKonteks('${k.id}')" title="${esc(k.name)}"><span class="kdot" style="background:${k.color}"></span><span class="side-klbl">${esc(k.name)}</span></button>`).join('')
+    + `<button class="side-manage" onclick="openKmanage()">⚙️ Atur konteks</button>`;
+}
+function filterByKonteks(kid){
+  taskFilterK=kid; go('tasks'); renderTasks();
+  if(window.innerWidth<=900) toggleSidebar(false);
+}
+function toggleCollapse(){
+  const c=document.body.classList.toggle('sb-collapsed');
+  try{localStorage.setItem('ui_sbCollapsed', c?'1':'0');}catch(e){}
+}
 function go(v){
   if(noteBuf && document.getElementById('v-notepage').classList.contains('active')){cleanupEmptyNote(); noteBuf=null; renderNotes();}
   document.querySelectorAll('.tab[data-v]').forEach(t=>t.classList.toggle('active',t.dataset.v===v));
@@ -786,12 +1131,8 @@ function go(v){
   if(v==='analytics')renderAnalytics();
   if(v==='home')renderHome();
   if(v==='notes')renderNotes();
+  if(v==='links')renderLinks();
 }
-
-/* ticker */
-(function(){const items=['Kerjaan','Konten','Ide','Meeting','Analytics','Brand','Planner','Konteks'];
-  const html=items.map(i=>`<span>${i}</span><span class="dot">✷</span>`).join('');
-  document.getElementById('track').innerHTML=html+html;})();
 
 /* HOME */
 function setRing(pct,done,tot){
@@ -865,6 +1206,7 @@ function setPlannerView(v){plannerView=v;
 }
 function renderPlanner(){
   const month=plannerView==='month';
+  document.querySelectorAll('#pvToggle .btn').forEach(bn=>{const on=bn.dataset.pv===plannerView; bn.classList.toggle('coral',on); bn.classList.toggle('ghost',!on);});
   document.getElementById('monthNav').style.display=month?'flex':'none';
   document.getElementById('calMonth').style.display=month?'block':'none';
   document.getElementById('plannerBody').style.display=month?'none':'block';
@@ -890,7 +1232,7 @@ function renderMonth(){
       const chips=day.map(it=>{const tt=it.time?`<b>${it.time}</b> `:'';
         if(it.k==='meet')return `<div class="cchip" style="border-left:5px solid ${kColorOf(it.kid)}"><span class="cl">${tt}📌 ${esc(it.text)}</span></div>`;
         if(it.k==='content'){const pf=PLATFORMS[it.plat]; return `<div class="cchip ${pf.c}" onclick="event.stopPropagation();editPost('${it.id}')"><span class="cl">${tt}${pf.e} ${esc(it.text)}</span></div>`;}
-        return `<div class="cchip task ${it.done?'doney':''}" onclick="event.stopPropagation();toggleTask(${it.id})"><span class="mc">${it.done?'✓':''}</span><span class="cl">${tt}${esc(it.text)}</span></div>`;
+        return `<div class="cchip task ${it.done?'doney':''}" onclick="event.stopPropagation()"><span class="mc" onclick="event.stopPropagation();toggleTask(${it.id})">${it.done?'✓':''}</span><span class="cl" style="cursor:pointer" onclick="event.stopPropagation();openTask(${it.id})">${tt}${esc(it.text)}</span></div>`;
       }).join('');
       html+=`<div class="cal-cell ${out?'out':''} ${isToday?'today':''}" onclick="openModal('${di}')"><div class="cal-daynum">${d.getDate()}</div>${chips}</div>`;
     }
@@ -916,7 +1258,7 @@ function renderList(){
     const lines=day.map(it=>{const tt=it.time?`<span class="atime">${it.time}</span>`:`<span class="atime none">—</span>`;
       if(it.k==='meet')return `<div class="aline">${tt}<span class="tp t-meet">Meeting</span><div class="atx">${esc(it.text)}</div><button class="lx" onclick="delAgenda('${it.id}')">✕</button></div>`;
       if(it.k==='content')return `<div class="aline">${tt}<span class="tp t-content">${PLATFORMS[it.plat]?PLATFORMS[it.plat].n:'Konten'}</span><div class="atx">${esc(it.text)} · ${it.status}</div><button class="lx" onclick="editPost('${it.id}')">✎</button></div>`;
-      return `<div class="aline">${tt}<span class="mc ${it.done?'on':''}" onclick="toggleTask(${it.id})">${it.done?'✓':''}</span><span class="tp ${it.late?'t-late':'t-task'}">${it.late?'Telat':'Tugas'}</span><div class="atx" style="${it.done?'text-decoration:line-through;opacity:.55':''}">${esc(it.text)}</div></div>`;
+      return `<div class="aline">${tt}<span class="mc ${it.done?'on':''}" onclick="toggleTask(${it.id})">${it.done?'✓':''}</span><span class="tp ${it.late?'t-late':'t-task'}">${it.late?'Telat':'Tugas'}</span><div class="atx" style="cursor:pointer;${it.done?'text-decoration:line-through;opacity:.55':''}" onclick="openTask(${it.id})">${esc(it.text)}</div><button class="lx" onclick="openTask(${it.id})" title="edit">✎</button></div>`;
     });
     const dname=d.toLocaleDateString('id-ID',{weekday:'long'});
     html+=`<div class="agenda-day ${i===0?'today':''}"><div class="adh"><b>${d.getDate()} ${d.toLocaleDateString('id-ID',{month:'short'})}</b><small>${dname}${i===0?' • hari ini':''}</small><button class="btn sm ghost" style="margin-left:auto" onclick="openModal('${di}')">+ tambah</button></div>${lines.join('')||'<div class="aline" style="color:#8a7480">— kosong —</div>'}</div>`;
@@ -995,20 +1337,51 @@ function toggleTask(id){const t=tasks.find(x=>x.id===id); if(!t)return; t.done=!
 }
 function delTask(id){tasks=tasks.filter(t=>t.id!==id); DB.set('tasks',tasks); renderTasks(); renderHome(); renderPlanner();}
 function setTaskFilter(k){taskFilterK=k; renderTasks();}
+/* task detail / edit */
+let taskEditId=null, taskDoneBuf=false;
+function openTask(id){
+  const t=tasks.find(x=>x.id===id); if(!t)return;
+  taskEditId=id;
+  document.getElementById('tdText').value=t.text||'';
+  document.getElementById('tdDesc').value=t.desc||'';
+  document.getElementById('tdK').innerHTML=kOptions(t.kid);
+  document.getElementById('tdDue').value=t.due||'';
+  document.getElementById('tdTime').value=t.time||'';
+  setTaskDone(!!t.done);
+  document.getElementById('taskOverlay').classList.add('show');
+  setTimeout(()=>document.getElementById('tdText').focus(),40);
+}
+function setTaskDone(v){ taskDoneBuf=!!v;
+  document.querySelectorAll('#tdStatusToggle button').forEach(b=>b.classList.toggle('on',(b.dataset.done==='true')===taskDoneBuf));
+}
+function closeTask(){ document.getElementById('taskOverlay').classList.remove('show'); taskEditId=null; }
+function saveTask(){
+  const t=tasks.find(x=>x.id===taskEditId); if(!t){closeTask();return;}
+  const text=document.getElementById('tdText').value.trim(); if(!text){shake();return;}
+  t.text=text; t.desc=document.getElementById('tdDesc').value.trim();
+  t.kid=document.getElementById('tdK').value; t.due=document.getElementById('tdDue').value;
+  t.time=document.getElementById('tdTime').value; t.done=taskDoneBuf;
+  DB.set('tasks',tasks); closeTask(); renderTasks(); renderHome(); renderPlanner(); toast('Tugas disimpan! ✦');
+}
+function delTaskFromModal(){ if(taskEditId!=null){ if(!confirm('Hapus tugas ini?'))return; delTask(taskEditId);} closeTask(); }
 function renderTasks(){
   kFilterBar('taskFilter',taskFilterK,'setTaskFilter');
+  refreshSideKonteks();
   let list=taskFilterK?tasks.filter(t=>t.kid===taskFilterK):tasks.slice();
   list.sort((a,b)=>(a.done-b.done)||((a.due||'9').localeCompare(b.due||'9'))||byTime(a,b));
   const today=iso(new Date());
   document.getElementById('taskList').innerHTML= list.length? list.map(t=>{
     const late=t.due&&!t.done&&t.due<today;
     return `<div class="task-item ${t.done?'done':''}">
-      <div class="check ${t.done?'on':''}" onclick="toggleTask(${t.id})">${t.done?'✓':''}</div>
-      <div class="ttext">${esc(t.text)}</div>
+      <div class="check ${t.done?'on':''}" onclick="event.stopPropagation();toggleTask(${t.id})">${t.done?'✓':''}</div>
+      <div class="tbody" onclick="openTask(${t.id})" title="klik untuk detail">
+        <div class="ttext">${esc(t.text)}</div>
+        ${t.desc?`<div class="tdescp">${esc(t.desc)}</div>`:''}
+      </div>
       <div class="tmeta">${t.kid?`<span class="tagchip"><span class="kdot" style="background:${kColorOf(t.kid)};width:10px;height:10px"></span> ${esc(kNameOf(t.kid))}</span>`:''}
       ${t.time?`<span class="due-chip">🕐 ${t.time}</span>`:''}
       ${t.due?`<span class="due-chip ${late?'late':''}">${fmtDate(t.due)}</span>`:''}
-      <button class="del" onclick="delTask(${t.id})">🗑️</button></div></div>`;
+      <button class="del" onclick="event.stopPropagation();delTask(${t.id})">🗑️</button></div></div>`;
   }).join('') : `<div class="empty"><span class="big">🎉</span>Nggak ada tugas di sini.</div>`;
 }
 
@@ -1030,11 +1403,11 @@ function renderIdeas(){
      allTags.map(t=>`<button class="tab mini ${ideaFilterTag===t?'active':''}" onclick="setFilter('${t}')">#${t}</button>`).join('')):'';
   const shown=ideaFilterTag?ideas.filter(i=>i.tags.includes(ideaFilterTag)):ideas;
   document.getElementById('ideaGrid').innerHTML= shown.length? shown.slice().reverse().map(i=>
-    `<div class="idea"><span class="pin">📌</span><div class="body">${esc(i.text)}</div>`+
+    `<div class="idea"><div class="body">${esc(i.text)}</div>`+
     (i.link?`<a href="${esc(i.link)}" target="_blank" rel="noopener">🔗 referensi</a>`:'')+
     `<div class="tags">${i.kid?`<span class="tagchip"><span class="kdot" style="background:${kColorOf(i.kid)};width:9px;height:9px"></span>${esc(kNameOf(i.kid))}</span>`:''}${i.tags.map(t=>`<span class="tagchip">#${t}</span>`).join('')}</div>`+
     `<button class="del" onclick="delIdea(${i.id})">🗑️</button></div>`
-  ).join('') : `<div class="empty" style="grid-column:1/-1"><span class="big">💡</span>Belum ada ide. Tempel yang pertama!</div>`;
+  ).join('') : `<div class="empty" style="grid-column:1/-1"><span class="big">💡</span>Belum ada ide. Simpan yang pertama!</div>`;
 }
 
 /* NOTES (notion-style full page) */
@@ -1045,7 +1418,7 @@ function renderNotes(){
   document.getElementById('noteGrid').innerHTML= shown.length? shown.slice().reverse().map(n=>{
     const first=(n.sections.find(s=>s.body)||{}).body||'';
     return `<div class="note" onclick="openNotePage(${n.id})" style="cursor:pointer"><button class="del" onclick="event.stopPropagation();delNote(${n.id})">🗑️</button><h4>${esc(n.title||'Tanpa judul')}</h4>
-     <div class="nbody">${esc(first).slice(0,140)||'(belum ada isi)'}</div>
+     <div class="nbody">${esc(stripHtml(first).slice(0,140))||'(belum ada isi)'}</div>
      <div class="nfoot"><span class="ncount">${n.sections.length} bagian${n.kid?' • '+esc(kNameOf(n.kid)):''}</span><span class="edit">buka →</span></div></div>`;
   }).join('') : `<div class="empty" style="grid-column:1/-1"><span class="big">📝</span>Belum ada catatan. Bikin yang pertama!</div>`;
 }
@@ -1065,11 +1438,21 @@ function renderNotePage(){
   document.getElementById('npSections').innerHTML=noteBuf.sections.map((s,i)=>
     `<div class="np-section"><button class="np-rm" onclick="rmNoteSection(${i})" title="hapus bagian">✕ hapus</button>
      <input class="np-h" placeholder="Sub-judul (opsional)" value="${esc(s.heading)}" oninput="noteBuf.sections[${i}].heading=this.value; saveNotesLive()">
-     <textarea class="np-b" placeholder="Tulis di sini..." oninput="noteBuf.sections[${i}].body=this.value; autoGrow(this); saveNotesLive()">${esc(s.body)}</textarea></div>`
+     <div class="np-b" contenteditable="true" data-idx="${i}" data-ph="Tulis di sini… (blok teks bisa ditebalkan, dijadikan judul, dibuat list, dll)"
+          onfocus="activeEditable=this" onblur="syncBody(this)"
+          oninput="noteBuf.sections[${i}].body=this.innerHTML; saveNotesLive()"></div></div>`
   ).join('');
-  document.querySelectorAll('#npSections .np-b').forEach(autoGrow);
+  document.querySelectorAll('#npSections .np-b').forEach(el=>{ el.innerHTML=toHtml(noteBuf.sections[+el.dataset.idx].body); });
 }
-function autoGrow(el){el.style.height='auto'; el.style.height=(el.scrollHeight+2)+'px';}
+/* rich-text helpers (Notion-style) */
+let activeEditable=null;
+function toHtml(body){ body=body||''; return /<[a-z/!]/i.test(body) ? body : esc(body).replace(/\n/g,'<br>'); }
+function stripHtml(h){ if(!h)return ''; const d=document.createElement('div'); d.innerHTML=h; return d.textContent||d.innerText||''; }
+function syncBody(el){ if(!noteBuf)return; const i=+el.dataset.idx; if(noteBuf.sections[i]){ noteBuf.sections[i].body=el.innerHTML; saveNotesLive(); } }
+function afterFmt(){ if(activeEditable){ activeEditable.focus(); syncBody(activeEditable); } }
+function fmt(cmd){ document.execCommand(cmd,false,null); afterFmt(); }
+function fmtBlock(tag){ document.execCommand('formatBlock',false,tag.toUpperCase()); afterFmt(); }
+function fmtHilite(){ try{document.execCommand('styleWithCSS',false,true);}catch(e){} if(!document.execCommand('hiliteColor',false,'#F6E27A')) document.execCommand('backColor',false,'#F6E27A'); afterFmt(); }
 function saveNotesLive(){noteBuf.updated=Date.now(); DB.set('notes',notes);
   const s=document.getElementById('npSaved'); if(s){s.textContent='tersimpan ✓'; clearTimeout(s._t); s._t=setTimeout(()=>s.textContent='tersimpan otomatis ✓',1000);}
 }
@@ -1078,13 +1461,100 @@ function addNoteSection(){noteBuf.sections.push({id:'s'+Date.now(),heading:'',bo
 function rmNoteSection(i){noteBuf.sections.splice(i,1); DB.set('notes',notes); renderNotePage();}
 function cleanupEmptyNote(){
   if(!noteBuf)return;
-  const empty=!(noteBuf.title||'').trim() && noteBuf.sections.every(s=>!(s.heading||'').trim()&&!(s.body||'').trim());
+  const empty=!(noteBuf.title||'').trim() && noteBuf.sections.every(s=>!(s.heading||'').trim()&&!stripHtml(s.body).trim());
   if(empty){notes=notes.filter(n=>n.id!==noteBuf.id);} else {noteBuf.title=(noteBuf.title||'').trim()||'Tanpa judul';}
   DB.set('notes',notes);
 }
 function closeNotePage(){cleanupEmptyNote(); noteBuf=null; go('notes'); renderNotes(); renderHome();}
 function deleteNotePage(){if(!confirm('Hapus catatan ini?'))return; if(noteBuf){notes=notes.filter(n=>n.id!==noteBuf.id); DB.set('notes',notes);} noteBuf=null; go('notes'); renderNotes(); renderHome();}
 function delNote(id){if(!confirm('Hapus catatan ini?'))return; notes=notes.filter(n=>n.id!==id); DB.set('notes',notes); renderNotes(); renderHome();}
+
+/* LINKS (kotak tautan) */
+let linkEditId=null;
+function domainOf(u){ try{return new URL(u).hostname.replace(/^www\./,'');}catch(e){return (u||'').replace(/^https?:\/\//,'').split('/')[0]||'link';} }
+function normUrl(u){ u=(u||'').trim(); if(!u)return ''; return /^https?:\/\//i.test(u)?u:'https://'+u; }
+function addLinkRow(type,url){
+  const wrap=document.getElementById('lkRows');
+  const row=document.createElement('div'); row.className='lk-row';
+  row.innerHTML=`<input class="inp lk-type-in" list="lkTypes" placeholder="kategori" value="${esc(type||'')}">
+    <input class="inp lk-url-in" placeholder="https://..." value="${esc(url||'')}">
+    <button class="lk-rowrm" onclick="this.parentElement.remove()" title="hapus baris">✕</button>`;
+  wrap.appendChild(row);
+}
+function collectLinkRows(){
+  return [...document.querySelectorAll('#lkRows .lk-row')]
+    .map(r=>({type:r.querySelector('.lk-type-in').value.trim(),url:normUrl(r.querySelector('.lk-url-in').value)}))
+    .filter(x=>x.url);
+}
+function resetLinkForm(){
+  linkEditId=null;
+  document.getElementById('lkTitle').value='';
+  document.getElementById('lkDesc').value='';
+  document.getElementById('lkRows').innerHTML=''; addLinkRow();
+  document.getElementById('lkFormTitle').textContent='Tambah kumpulan link';
+  document.getElementById('lkSaveBtn').textContent='+ Simpan';
+  document.getElementById('lkCancelBtn').style.display='none';
+}
+function saveLink(){
+  const title=document.getElementById('lkTitle').value.trim(); if(!title){shake();return;}
+  const desc=document.getElementById('lkDesc').value.trim();
+  const items=collectLinkRows(); if(!items.length){toast('Isi minimal 1 link ✎');return;}
+  if(linkEditId){ const it=links.find(l=>l.id===linkEditId); if(it){it.title=title; it.desc=desc; it.items=items;} }
+  else { links.push({id:'lk'+Date.now(),title,desc,items}); }
+  DB.set('links',links); resetLinkForm(); renderLinks(); toast('Tersimpan! ✦');
+}
+function editLink(id){
+  const it=links.find(l=>l.id===id); if(!it)return;
+  linkEditId=id;
+  document.getElementById('lkTitle').value=it.title||'';
+  document.getElementById('lkDesc').value=it.desc||'';
+  document.getElementById('lkRows').innerHTML='';
+  (it.items&&it.items.length?it.items:[{}]).forEach(x=>addLinkRow(x.type,x.url));
+  document.getElementById('lkFormTitle').textContent='Edit kumpulan link';
+  document.getElementById('lkSaveBtn').textContent='Simpan perubahan';
+  document.getElementById('lkCancelBtn').style.display='inline-block';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function delLink(id){ if(!confirm('Hapus kumpulan link ini?'))return; links=links.filter(l=>l.id!==id); DB.set('links',links); if(linkEditId===id)resetLinkForm(); renderLinks(); }
+function toggleLkCard(head){ head.parentElement.classList.toggle('open'); }
+function refreshLkCats(){
+  const sel=document.getElementById('lkCatFilter'); if(!sel)return;
+  const cur=sel.value;
+  const cats=[...new Set(links.flatMap(l=>(l.items||[]).map(x=>x.type||'Lainnya')))].sort((a,b)=>a.localeCompare(b));
+  sel.innerHTML='<option value="">Semua kategori</option>'+cats.map(c=>`<option value="${esc(c)}" ${c===cur?'selected':''}>${esc(c)}</option>`).join('');
+}
+function renderLinks(){
+  const el=document.getElementById('linkList'); if(!el)return;
+  refreshLkCats();
+  const q=(document.getElementById('lkSearch')?document.getElementById('lkSearch').value:'').trim().toLowerCase();
+  const catF=document.getElementById('lkCatFilter')?document.getElementById('lkCatFilter').value:'';
+  if(!links.length){ el.innerHTML=`<div class="empty"><span class="big">🔗</span>Belum ada link. Tambah kumpulan pertamamu di atas!</div>`; return; }
+  const matches=links.slice().reverse().map(l=>{
+    const all=l.items||[];
+    const items=catF?all.filter(x=>(x.type||'Lainnya')===catF):all;
+    const hay=(l.title+' '+(l.desc||'')+' '+all.map(x=>(x.type||'')+' '+x.url+' '+domainOf(x.url)).join(' ')).toLowerCase();
+    return {l,items,ok:(!q||hay.includes(q))&&(!catF||items.length>0)};
+  }).filter(o=>o.ok);
+  if(!matches.length){ el.innerHTML=`<div class="empty"><span class="big">🔍</span>Nggak ada yang cocok. Coba kata kunci atau kategori lain.</div>`; return; }
+  el.innerHTML=matches.map(({l,items})=>{
+    const n=items.length, groups={};
+    items.forEach(x=>{const t=x.type||'Lainnya'; (groups[t]=groups[t]||[]).push(x);});
+    const body=Object.entries(groups).map(([t,arr])=>
+      `<div class="lk-group"><span class="lk-type">${esc(t)}</span><div class="lk-pills">`+
+      arr.map(x=>`<a class="lk-pill" href="${esc(x.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(domainOf(x.url))} ↗</a>`).join('')+
+      `</div></div>`).join('');
+    return `<div class="lk-card open">
+      <div class="lk-head" onclick="toggleLkCard(this)">
+        <div class="lk-headmain"><b>${esc(l.title)}</b>${l.desc?`<div class="lk-desc">${esc(l.desc)}</div>`:''}</div>
+        <span class="lk-count">🔗 ${n}</span><span class="lk-chev">▾</span>
+      </div>
+      <div class="lk-body">
+        ${body||'<div class="helper" style="margin:0">Belum ada link.</div>'}
+        <div class="lk-actions"><button class="btn sm ghost" onclick="editLink('${l.id}')">✎ Edit</button><button class="btn sm" style="background:#FAD9D0" onclick="delLink('${l.id}')">🗑️ Hapus</button></div>
+      </div>
+    </div>`;
+  }).join('');
+}
 
 /* CONTENT PLAN */
 function renderContent(){ renderPillars(); renderPlanList(); }
@@ -1215,6 +1685,7 @@ function toast(msg){const t=document.getElementById('toast'); t.textContent=msg;
 function shake(){toast('eh, ada yang belum diisi ✎');}
 document.getElementById('overlay').addEventListener('click',e=>{if(e.target.id==='overlay')closeModal();});
 document.getElementById('kOverlay').addEventListener('click',e=>{if(e.target.id==='kOverlay')closeKmanage();});
+document.getElementById('taskOverlay').addEventListener('click',e=>{if(e.target.id==='taskOverlay')closeTask();});
 
 /* ===== fungsi sinkron cloud ===== */
 function setCloudBadge(state){
@@ -1241,9 +1712,10 @@ function reloadState(){
   ideas=DB.get('ideas',ideas); posts=DB.get('posts',posts); agenda=DB.get('agenda',agenda);
   pillars=DB.get('pillars',pillars); colors=DB.get('colors',colors); voice=DB.get('voice',voice);
   hashSets=DB.get('hashSets',hashSets); brand=DB.get('brand',brand); perf=DB.get('perf',perf); kpis=DB.get('kpis',kpis);
+  links=DB.get('links',links);
   notes.forEach(n=>{ if(!Array.isArray(n.sections)){ n.sections = n.body ? [{id:'s'+Math.random().toString(36).slice(2),heading:'',body:n.body}] : []; delete n.body; } });
 }
-function renderAll(){ refreshKselects(); renderHome(); renderPlanner(); renderTasks(); renderContent(); renderIdeas(); renderNotes(); renderAnalytics(); renderBrand(); }
+function renderAll(){ refreshKselects(); renderHome(); renderPlanner(); renderTasks(); renderContent(); renderIdeas(); renderNotes(); renderAnalytics(); renderLinks(); }
 async function cloudLoad(){
   try{ const res=await supaRpc('rasya_load',{p_key:SPACE_KEY});
     if(res){ lastRemote=new Date(res.updated_at).getTime(); applyBlob(res.data); }
@@ -1268,15 +1740,25 @@ async function cloudPoll(){
   }catch(e){}
 }
 
+/* sinkron lebih responsif: simpan saat pindah/tutup, tarik saat kembali */
+document.addEventListener('visibilitychange',()=>{
+  if(!cloudOK)return;
+  if(document.visibilityState==='hidden'){ clearTimeout(pushTimer); cloudPush(); }
+  else { cloudPoll(); }
+});
+window.addEventListener('pagehide',()=>{ if(cloudOK){ clearTimeout(pushTimer); cloudPush(); } });
+
 /* init */
 (async function init(){
+  if(localStorage.getItem('ui_sbCollapsed')==='1') document.body.classList.add('sb-collapsed');
+  document.querySelectorAll('.sidebar .tab').forEach(t=>t.title=t.textContent.trim());
   document.getElementById('pfPlat').innerHTML=Object.entries(PLATFORMS).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('');
   initCaption();
   setCloudBadge('connecting');
   cloudOK=await cloudLoad();
   if(cloudOK) reloadState();
   refreshKselects();
-  renderHome(); renderPlanner(); renderTasks(); renderContent(); renderIdeas(); renderNotes(); renderAnalytics(); renderBrand();
+  renderHome(); renderPlanner(); renderTasks(); renderContent(); renderIdeas(); renderNotes(); renderAnalytics(); renderLinks(); resetLinkForm();
   if(cloudOK){ setCloudBadge('ok'); await cloudPush(); setInterval(cloudPoll,12000); }
   else setCloudBadge('off');
 })();
