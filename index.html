@@ -571,6 +571,56 @@ nav.tabs{
 .mini-item, .mini-item .txt{min-width:0}
 .two-col > *{min-width:0}
 
+/* ---- home progress panel ---- */
+.prog-main{display:flex; align-items:center; gap:24px; flex-wrap:wrap}
+.ring-box{position:relative; width:114px; height:114px; flex-shrink:0}
+.ring-box .ring{width:114px; height:114px}
+.ring-center{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1}
+.ring-pct{font-size:27px; font-weight:800; color:var(--ink); letter-spacing:-.01em}
+.ring-cap{font-size:11px; color:#8a7480; font-weight:600; margin-top:3px}
+.prog-hint{font-weight:500; font-size:12.5px; color:#8a7480; margin-left:8px}
+.prog-right{flex:1; min-width:230px}
+.prog-lead{font-weight:700; font-size:15px; margin-bottom:12px}
+.prog-tiles{display:grid; grid-template-columns:repeat(3,1fr); gap:10px}
+.ptile{border:1.5px solid var(--line); border-radius:14px; padding:11px 13px}
+.ptile .pv{font-size:21px; font-weight:800; line-height:1; font-variant-numeric:tabular-nums}
+.ptile .pl{font-size:10.5px; color:#5c3f39; font-weight:700; margin-top:5px; text-transform:uppercase; letter-spacing:.03em}
+.ptile.done{background:#E5F5C9}
+.ptile.month{background:var(--blush)}
+.ptile.today{background:var(--sky)}
+@media(max-width:430px){ .prog-tiles{grid-template-columns:1fr 1fr} .ring-box,.ring-box .ring{width:100px; height:100px} }
+
+/* ---- progress cat mascot ---- */
+.cat-box{display:flex; flex-direction:column; align-items:center; gap:7px; flex-shrink:0; width:118px}
+.cat{width:104px; height:104px; overflow:visible; animation:catbob 3.4s ease-in-out infinite; transform-origin:60px 90px}
+@keyframes catbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.cat.cat-bounce{animation:catcheer .62s ease-in-out infinite}
+@keyframes catcheer{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+.cat.joy #catDisc{fill:var(--lime)}
+.cat-say{font-size:12px; font-weight:700; color:var(--wine); text-align:center; background:#fff; border:1.5px solid var(--line); border-radius:100px; padding:4px 12px; line-height:1.25; max-width:130px}
+
+/* fur color changes with mood */
+.cat .cat-fur{fill:#FBF5E7}
+.cat .cat-fur-stroke{stroke:#FBF5E7}
+.cat.mood-sleep  .cat-fur{fill:#CBC2D6}   .cat.mood-sleep  .cat-fur-stroke{stroke:#CBC2D6}
+.cat.mood-play   .cat-fur{fill:#F6C9A6}   .cat.mood-play   .cat-fur-stroke{stroke:#F6C9A6}
+.cat.mood-almost .cat-fur{fill:#EFB07C}   .cat.mood-almost .cat-fur-stroke{stroke:#EFB07C}
+.cat.mood-party  .cat-fur{fill:#F2DC96}   .cat.mood-party  .cat-fur-stroke{stroke:#F2DC96}
+
+/* tail gently wags */
+#catTail{transform-origin:84px 101px; animation:tailwag 3.2s ease-in-out infinite}
+@keyframes tailwag{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(7deg)}}
+
+/* reaction when a task is completed */
+.cat-box{position:relative}
+.cat-pop{position:absolute; top:2px; right:14px; font-size:17px; color:var(--coral); opacity:0; pointer-events:none}
+.cat-box.reacting .cat-pop{animation:catpophop .95s ease forwards}
+.cat-box.reacting .cat{animation:catpopsquash .5s ease}
+.cat-box.reacting #catTail{animation:tailwagfast .3s ease-in-out 3}
+@keyframes catpophop{0%{opacity:0; transform:translateY(6px) scale(.5)}25%{opacity:1; transform:translateY(-4px) scale(1)}100%{opacity:0; transform:translateY(-24px) scale(1)}}
+@keyframes catpopsquash{0%{transform:scale(1)}30%{transform:scale(1.12,.9) translateY(-3px)}55%{transform:scale(.96,1.05)}100%{transform:scale(1)}}
+@keyframes tailwagfast{0%,100%{transform:rotate(-13deg)}50%{transform:rotate(15deg)}}
+
 /* ---- Kotak Tautan (links hub) ---- */
 .lk-row{display:flex; gap:8px; align-items:center; margin-bottom:8px}
 .lk-row .lk-type-in{max-width:160px; margin-bottom:0}
@@ -669,15 +719,68 @@ nav.tabs{
   </div>
 
   <div class="panel" style="margin-bottom:22px">
-    <div class="subhead" style="margin-top:0">Progress hari ini</div>
-    <div class="ring-wrap">
-      <svg class="ring" viewBox="0 0 100 100">
-        <circle class="bg" cx="50" cy="50" r="42"></circle>
-        <circle class="fg" id="ringFg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"></circle>
-      </svg>
-      <div>
-        <div class="ring-num" id="ringNum">0/0</div>
-        <div class="helper" id="ringSub" style="margin:5px 0 0">—</div>
+    <div class="subhead" style="margin-top:0">Progress tugas <span class="prog-hint">dari semua tugasmu</span></div>
+    <div class="prog-main">
+      <div class="ring-box">
+        <svg class="ring" viewBox="0 0 100 100">
+          <circle class="bg" cx="50" cy="50" r="42"></circle>
+          <circle class="fg" id="ringFg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"></circle>
+        </svg>
+        <div class="ring-center"><span class="ring-pct" id="ringPct">0%</span><span class="ring-cap">selesai</span></div>
+      </div>
+      <div class="cat-box">
+        <svg class="cat" id="progCat" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <g id="catSparkle" style="display:none">
+            <path d="M16 30 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#E3C94B"/>
+            <path d="M104 46 l1.6 4 4 1.6 -4 1.6 -1.6 4 -1.6 -4 -4 -1.6 4 -1.6z" fill="#D6472E"/>
+          </g>
+          <g id="catConfetti" style="display:none">
+            <rect x="18" y="18" width="6" height="6" rx="1" fill="#D6472E" transform="rotate(20 21 21)"/>
+            <rect x="96" y="22" width="6" height="6" rx="1" fill="#AEC8E6" transform="rotate(-15 99 25)"/>
+            <circle cx="26" cy="52" r="3" fill="#E3C94B"/>
+            <circle cx="98" cy="60" r="3" fill="#F4C9D6"/>
+          </g>
+          <g id="catZzz" style="display:none" fill="#4A1E22" font-family="Poppins,sans-serif" font-weight="700">
+            <text x="88" y="40" font-size="10">z</text><text x="96" y="30" font-size="13">z</text><text x="105" y="18" font-size="16">z</text>
+          </g>
+          <circle id="catDisc" cx="60" cy="72" r="40" fill="#F4C9D6" stroke="#4A1E22" stroke-width="3"/>
+          <path class="cat-fur" d="M40 42 L31 15 L57 33 Z" fill="#FBF5E7" stroke="#4A1E22" stroke-width="3" stroke-linejoin="round"/>
+          <path class="cat-fur" d="M80 42 L89 15 L63 33 Z" fill="#FBF5E7" stroke="#4A1E22" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M41 36 L36 22 L50 32 Z" fill="#F4C9D6"/>
+          <path d="M79 36 L84 22 L70 32 Z" fill="#F4C9D6"/>
+          <g id="catHat" style="display:none">
+            <path d="M48 32 L60 8 L72 32 Z" fill="#E3C94B" stroke="#4A1E22" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="60" cy="9" r="4" fill="#D6472E" stroke="#4A1E22" stroke-width="2"/>
+          </g>
+          <g id="catTail">
+            <path class="cat-tailline" d="M84 101 q30 8 30 -18 q-1 -16 -13 -16" fill="none" stroke="#4A1E22" stroke-width="13" stroke-linecap="round"/>
+            <path class="cat-tailline cat-fur-stroke" d="M84 101 q30 8 30 -18 q-1 -16 -13 -16" fill="none" stroke="#FBF5E7" stroke-width="8.5" stroke-linecap="round"/>
+          </g>
+          <circle class="cat-fur" cx="60" cy="66" r="30" fill="#FBF5E7" stroke="#4A1E22" stroke-width="3"/>
+          <ellipse cx="45" cy="74" rx="7" ry="5" fill="#F4C9D6"/>
+          <ellipse cx="75" cy="74" rx="7" ry="5" fill="#F4C9D6"/>
+          <g stroke="#4A1E22" stroke-width="2" stroke-linecap="round">
+            <line x1="30" y1="66" x2="46" y2="68"/><line x1="30" y1="73" x2="46" y2="73"/>
+            <line x1="90" y1="66" x2="74" y2="68"/><line x1="90" y1="73" x2="74" y2="73"/>
+          </g>
+          <g id="catEyesOpen">
+            <circle cx="51" cy="62" r="4.2" fill="#4A1E22"/><circle cx="69" cy="62" r="4.2" fill="#4A1E22"/>
+            <circle cx="52.4" cy="60.6" r="1.3" fill="#fff"/><circle cx="70.4" cy="60.6" r="1.3" fill="#fff"/>
+          </g>
+          <g id="catEyesClosed" style="display:none" stroke="#4A1E22" stroke-width="3" fill="none" stroke-linecap="round">
+            <path d="M47 62 q4 4 8 0"/><path d="M65 62 q4 4 8 0"/>
+          </g>
+          <path d="M57 71 L63 71 L60 75 Z" fill="#D6472E"/>
+          <path d="M60 75 q-5 5 -9 2 M60 75 q5 5 9 2" stroke="#4A1E22" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <ellipse class="cat-fur" cx="49" cy="99" rx="10" ry="7" fill="#FBF5E7" stroke="#4A1E22" stroke-width="3"/>
+          <ellipse class="cat-fur" cx="71" cy="99" rx="10" ry="7" fill="#FBF5E7" stroke="#4A1E22" stroke-width="3"/>
+        </svg>
+        <span class="cat-pop" id="catPop">♥</span>
+        <div class="cat-say" id="catSay">…</div>
+      </div>
+      <div class="prog-right">
+        <div class="prog-lead" id="progLead">—</div>
+        <div class="prog-tiles" id="progTiles"></div>
       </div>
     </div>
   </div>
@@ -1135,11 +1238,43 @@ function go(v){
 }
 
 /* HOME */
-function setRing(pct,done,tot){
+function setCatMood(pct,total){
+  const cat=document.getElementById('progCat'), say=document.getElementById('catSay'); if(!cat)return;
+  const show=(id,on)=>{const el=document.getElementById(id); if(el)el.style.display=on?'':'none';};
+  let mood,txt;
+  if(!total){ mood='sleep'; txt='belum ada tugas 😴'; }
+  else if(pct===0){ mood='sleep'; txt='ayo mulai, aku nungguin 😴'; }
+  else if(pct<34){ mood='awake'; txt='baru mulai, semangat! 🐾'; }
+  else if(pct<67){ mood='play'; txt='lagi gas nih! 😺'; }
+  else if(pct<100){ mood='almost'; txt='hampir kelar! ✨'; }
+  else { mood='party'; txt='yeay, kelar semua! 🎉'; }
+  const sleeping=mood==='sleep', party=mood==='party';
+  show('catEyesClosed',sleeping); show('catEyesOpen',!sleeping);
+  show('catZzz',sleeping); show('catHat',party); show('catConfetti',party);
+  show('catSparkle',mood==='almost'||party);
+  cat.classList.remove('mood-sleep','mood-awake','mood-play','mood-almost','mood-party');
+  cat.classList.add('mood-'+mood);
+  cat.classList.toggle('cat-bounce',party); cat.classList.toggle('joy',party);
+  if(say)say.textContent=txt;
+}
+function catReact(){
+  const box=document.querySelector('.cat-box'); if(!box)return;
+  box.classList.remove('reacting'); void box.offsetWidth; box.classList.add('reacting');
+  clearTimeout(box._t); box._t=setTimeout(()=>box.classList.remove('reacting'),950);
+}
+function setProgress(pct,done,total,x){
   const c=2*Math.PI*42, fg=document.getElementById('ringFg');
-  fg.style.strokeDasharray=c; fg.style.strokeDashoffset=c*(1-pct/100);
-  document.getElementById('ringNum').textContent=tot?done+'/'+tot:'0';
-  document.getElementById('ringSub').textContent=tot?(pct===100?'kelar semua! 🎉':pct+'% beres, ayo!'):'santai, kosong ☕';
+  if(fg){fg.style.strokeDasharray=c; fg.style.strokeDashoffset=c*(1-pct/100);}
+  const p=document.getElementById('ringPct'); if(p)p.textContent=pct+'%';
+  const lead=document.getElementById('progLead');
+  if(lead) lead.textContent = total ? `${done} dari ${total} tugas selesai${pct===100?' — kelar semua! 🎉':''}` : 'Belum ada tugas — tambah dulu di Tasks';
+  const tiles=document.getElementById('progTiles');
+  if(tiles) tiles.innerHTML=[
+    {cls:'done', v:done, l:'Total selesai'},
+    {cls:'month', v:x.monthTot?`${x.monthDone}/${x.monthTot}`:'0', l:'Bulan ini'},
+    {cls:'today', v:x.todayTot?`${x.todayDone}/${x.todayTot}`:'0', l:'Hari ini'}
+  ].map(t=>`<div class="ptile ${t.cls}"><div class="pv">${t.v}</div><div class="pl">${t.l}</div></div>`).join('');
+  setCatMood(pct,total);
 }
 function renderHome(){
   const h=new Date().getHours();
@@ -1151,8 +1286,12 @@ function renderHome(){
   const todayTasks=tasks.filter(t=>t.due===tdy||(t.due&&t.due<tdy&&!t.done));
   const todayPosts=posts.filter(p=>p.date===tdy);
   const todayMeet=agenda.filter(a=>a.date===tdy);
-  const doneCount=todayTasks.filter(t=>t.done).length, tot=todayTasks.length;
-  setRing(tot?Math.round(doneCount/tot*100):0,doneCount,tot);
+  const totalAll=tasks.length, doneAll=tasks.filter(t=>t.done).length;
+  const pctAll=totalAll?Math.round(doneAll/totalAll*100):0;
+  const ym=new Date().getFullYear()+'-'+String(new Date().getMonth()+1).padStart(2,'0');
+  const monthTasks=tasks.filter(t=>t.due&&t.due.slice(0,7)===ym);
+  const todayDone=todayTasks.filter(t=>t.done).length;
+  setProgress(pctAll,doneAll,totalAll,{monthDone:monthTasks.filter(t=>t.done).length,monthTot:monthTasks.length,todayDone,todayTot:todayTasks.length});
 
   const rows=[];
   todayMeet.forEach(a=>rows.push({type:'meet',time:a.time,label:'Meeting',text:a.text}));
@@ -1333,6 +1472,7 @@ function addTask(){
 function toggleTask(id){const t=tasks.find(x=>x.id===id); if(!t)return; t.done=!t.done; DB.set('tasks',tasks);
   const tdy=iso(new Date()); const left=tasks.filter(x=>(x.due===tdy||(x.due&&x.due<tdy))&&!x.done).length;
   renderTasks(); renderHome(); renderPlanner();
+  if(t.done) catReact();
   if(t.done&&left===0){toast('Semua kelar hari ini! 🎉');}
 }
 function delTask(id){tasks=tasks.filter(t=>t.id!==id); DB.set('tasks',tasks); renderTasks(); renderHome(); renderPlanner();}
